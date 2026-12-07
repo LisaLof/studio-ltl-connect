@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { usePageMetadata } from "@/seo";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -14,13 +14,7 @@ import trendCardVarSommar from "@/assets/trend-card-var-sommar-2027.jpg";
 import trendCardVarSommar2028 from "@/assets/trend-card-var-sommar-2028.jpg";
 
 const Trend = () => {
-  useEffect(() => {
-    document.title = "Trend & Inspiration Light | Trendrapporter för företag";
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute("content", "Trend & Inspiration Light är koncentrerade trendrapporter i PDF-format med färgpaletter, moodboards och visuella riktningar för företag.");
-    }
-  }, []);
+  usePageMetadata("/trend");
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {

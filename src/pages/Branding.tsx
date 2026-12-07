@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { usePageMetadata } from "@/seo";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -6,13 +6,7 @@ import brandingEra from "@/assets/branding-era.jpg";
 import brandingSerenzia from "@/assets/branding-serenzia.jpg";
 
 const Branding = () => {
-  useEffect(() => {
-    document.title = "Branding Bas | Visuell identitet för företag";
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute("content", "Branding Bas är ett komplett grundpaket för företag som vill bygga en professionell och hållbar visuell identitet.");
-    }
-  }, []);
+  usePageMetadata("/branding");
   return (
     <div className="min-h-screen bg-background">
       <Header activePage="branding" />

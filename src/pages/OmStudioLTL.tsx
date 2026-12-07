@@ -1,17 +1,11 @@
-import { useEffect } from "react";
+import { usePageMetadata } from "@/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import aboutHero from "@/assets/about-hero.webp";
 import contactCard from "@/assets/contact-card.jpg";
 
 const OmStudioLTL = () => {
-  useEffect(() => {
-    document.title = "Om Studio LTL | Branding, färg och trendinsikter";
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute("content", "Studio LTL drivs av Lisa Löfgren och erbjuder strategisk branding, färg- och trendarbete för företag som vill växa hållbart.");
-    }
-  }, []);
+  usePageMetadata("/om-studio-ltl");
   return (
     <div className="min-h-screen bg-background">
       <Header activePage="om-studio-ltl" />

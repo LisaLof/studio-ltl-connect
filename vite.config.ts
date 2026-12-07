@@ -9,7 +9,7 @@ export default defineConfig(({ mode }) => ({
     host: "::",
     port: 8080,
   },
-  base: mode === 'production' ? './' : '/',
+  base: '/',
   plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
   build: {
   outDir: 'docs',

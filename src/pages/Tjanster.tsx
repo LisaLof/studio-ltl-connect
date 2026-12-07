@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { usePageMetadata } from "@/seo";
 import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -9,16 +9,7 @@ import heroPositionsanalys from "@/assets/tjanster-hero-positionsanalys.jpg";
 import heroStrategiSession from "@/assets/tjanster-hero-strategi-session.jpg";
 
 const Tjanster = () => {
-  useEffect(() => {
-    document.title = "Tjänster | Studio LTL";
-    const metaDescription = document.querySelector('meta[name="description"]');
-    if (metaDescription) {
-      metaDescription.setAttribute(
-        "content",
-        "Studio LTL hjälper företag att förstå vad deras visuella uttryck signalerar idag och vilka beslut som behöver prioriteras framåt."
-      );
-    }
-  }, []);
+  usePageMetadata("/tjanster");
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
