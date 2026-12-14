@@ -23,7 +23,10 @@ const HeroSection = () => {
       {/* Body Text below hero */}
       <div className="px-6 md:px-12 py-10">
         <p className="font-body text-body text-foreground max-w-body-text">
-          Jag hjälper företag att skapa genomtänkta visuella uttryck som stärker varumärket och gör det enklare att växa med tydlighet och riktning. Genom design, trendanalys och strategiskt tänkande bygger vi en visuell grund som känns professionell, relevant och hållbar över tid.
+          Studio LTL är en oberoende designstudio i Skåne som erbjuder art direction, grafisk design, varumärkesutveckling och visuell kommunikation för företag.
+        </p>
+        <p className="font-body text-body text-foreground max-w-body-text mt-4">
+          Jag hjälper dig med allt från visuell analys, strategi och konceptutveckling till logotyper, grafiska profiler, grafiska mallar, förpackningsdesign och hemsidor. Oavsett om du behöver ett sammanhållet visuellt koncept eller hjälp med ett enskilt designuppdrag anpassas lösningen efter ditt företags behov.
         </p>
       </div>
     </section>

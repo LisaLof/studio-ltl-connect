@@ -30,6 +30,12 @@ const Tjanster = () => {
           </h1>
           <div className="font-body text-body leading-relaxed text-foreground max-w-[620px] space-y-4">
             <p>
+              Studio LTL kombinerar strategisk kompetens med kreativ och praktisk designproduktion. Jag hjälper företag med grafisk design, art direction, varumärkesutveckling, förpackningsdesign, webbdesign, grafiska mallar, broschyrer, kataloger, presentationer och marknadsföringsmaterial för både tryckta och digitala medier.
+            </p>
+            <p>
+              Du kan anlita mig för hela designprocessen, från analys, strategi och idé till färdig leverans, eller för mindre, avgränsade uppdrag.
+            </p>
+            <p>
               Studio LTL hjälper företag att förstå vad deras visuella uttryck signalerar idag och vilka beslut som behöver prioriteras framåt.
             </p>
             <p>
@@ -51,7 +57,7 @@ const Tjanster = () => {
               <div className="rounded-lg overflow-hidden border-2 border-transparent transition-colors duration-200 group-hover:border-primary">
                 <img
                   src={cardPositionsanalys}
-                  alt="Förhandsvisning av Visuell positionsanalys – moodboard, färgprover och visuella referenser på arbetsbord"
+                  alt="Förhandsvisning av Visuell positionsanalys, moodboard, färgprover och visuella referenser på arbetsbord"
                   className="w-full aspect-square object-cover"
                   loading="lazy"
                 />
@@ -66,7 +72,7 @@ const Tjanster = () => {
               <div className="rounded-lg overflow-hidden border-2 border-transparent transition-colors duration-200 group-hover:border-primary">
                 <img
                   src={cardStrategiSession}
-                  alt="Förhandsvisning av Visuell strategi-session – arbetsmöte vid skärm med layoutskisser och anteckningar"
+                  alt="Förhandsvisning av Visuell strategi-session, arbetsmöte vid skärm med layoutskisser och anteckningar"
                   className="w-full aspect-square object-cover"
                   loading="lazy"
                 />
@@ -115,7 +121,7 @@ const Tjanster = () => {
               <li>3 huvudsakliga observationsområden</li>
               <li>3 konkreta rekommendationer</li>
               <li>Prioriterad handlingslista</li>
-              <li>PDF-rapport på 10–15 sidor</li>
+              <li>PDF-rapport på 10 till 15 sidor</li>
             </ul>
             <p className="mb-1">Resultat</p>
             <p className="mb-1">Ni får en tydligare bild av:</p>
@@ -132,7 +138,7 @@ const Tjanster = () => {
             </p>
           </div>
           <Link
-            to="/om-studio-ltl"
+            to="/om-studio-ltl/"
             className="inline-block font-body font-medium text-button bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:bg-primary-hover transition-colors duration-200"
           >
             Beställ via kontakt
@@ -183,7 +189,7 @@ const Tjanster = () => {
             <p>6 000 kr exkl. moms</p>
           </div>
           <Link
-            to="/om-studio-ltl"
+            to="/om-studio-ltl/"
             className="inline-block font-body font-medium text-button bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:bg-primary-hover transition-colors duration-200"
           >
             Beställ via kontakt

@@ -18,7 +18,7 @@ const Branding = () => {
             Branding Bas
           </h1>
           <p className="font-body text-body text-foreground max-w-[620px] leading-relaxed">
-            En stark visuell grund gör det enklare att växa, kommunicera tydligt och skapa förtroende. Genom att arbeta strategiskt från början undviker du dyra omtag senare och får en identitet som håller över tid. Studio LTL hjälper dig att bygga en stabil och estetiskt genomtänkt bas som kan utvecklas i takt med ditt företag.
+            En stark visuell grund gör det enklare att växa, kommunicera tydligt och skapa förtroende. Genom att arbeta strategiskt från början undviker du dyra omtag senare och får en identitet som håller över tid. Studio LTL hjälper dig med varumärkesdesign och logotypdesign för en stabil och estetiskt genomtänkt grafisk profil som kan utvecklas i takt med ditt företag.
           </p>
         </section>
 
@@ -27,13 +27,13 @@ const Branding = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <img 
               src={brandingEra} 
-              alt="Visuell identitet för ERA Clothing – logotyp och förpackningsdesign i minimalistisk stil"
+              alt="Visuell identitet för ERA Clothing, logotyp och förpackningsdesign i minimalistisk stil"
               className="w-full h-auto rounded-lg border border-[#828282]"
               loading="lazy"
             />
             <img 
               src={brandingSerenzia} 
-              alt="Visuell identitet för Serenzia Konsult – visitkort och varumärkesmaterial i elegant design"
+              alt="Visuell identitet för Serenzia Konsult, visitkort och varumärkesmaterial i elegant design"
               className="w-full h-auto rounded-lg border border-[#828282]"
               loading="lazy"
             />
@@ -46,7 +46,7 @@ const Branding = () => {
             Vad som ingår
           </h2>
           <p className="font-body text-body text-foreground max-w-[620px] leading-relaxed mb-6">
-            Branding Bas är ett komplett grundpaket för företag som vill lansera med en tydlig och professionell visuell identitet. Paketet ger dig en genomarbetad logotyp, färger, typografi och enkla mallar som gör det lätt att kommunicera konsekvent från start.
+            Branding Bas är ett komplett grundpaket för företag som vill lansera med en tydlig och professionell visuell identitet. Paketet ger dig en genomarbetad logotyp, färger, typografi och enkla grafiska mallar som gör det lätt att kommunicera konsekvent från start.
           </p>
           <p className="font-body text-body text-foreground mb-4">
             I paketet ingår:
@@ -108,7 +108,7 @@ const Branding = () => {
         {/* CTA Section */}
         <section className="py-12 pb-16">
           <Link
-            to="/om-studio-ltl"
+            to="/om-studio-ltl/"
             className="inline-block font-body text-menu bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:bg-primary/90 transition-colors duration-200"
           >
             Beställ via kontakt

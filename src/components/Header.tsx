@@ -12,7 +12,7 @@ const Header = ({ activePage }: HeaderProps) => {
       <Link to="/" className="block w-full">
         <img 
           src={headerLogo} 
-          alt="Studio LTL logotyp – designstudio för branding och trender"
+          alt="Studio LTL logotyp, designstudio för branding och trender"
           className="w-full h-auto object-cover"
           loading="eager"
         />
@@ -23,7 +23,7 @@ const Header = ({ activePage }: HeaderProps) => {
         <ul className="flex gap-8 font-body text-menu text-foreground">
           <li>
             <Link 
-              to="/om-studio-ltl" 
+              to="/om-studio-ltl/"
               className={`transition-colors duration-200 ${
                 activePage === "om-studio-ltl" 
                   ? "text-primary" 
@@ -35,7 +35,7 @@ const Header = ({ activePage }: HeaderProps) => {
           </li>
           <li>
             <Link 
-              to="/trend" 
+              to="/trend/"
               className={`transition-colors duration-200 ${
                 activePage === "trend" 
                   ? "text-primary" 
@@ -47,7 +47,7 @@ const Header = ({ activePage }: HeaderProps) => {
           </li>
           <li>
             <Link 
-              to="/branding" 
+              to="/branding/"
               className={`transition-colors duration-200 ${
                 activePage === "branding" 
                   ? "text-primary" 
@@ -59,7 +59,7 @@ const Header = ({ activePage }: HeaderProps) => {
           </li>
           <li>
             <Link 
-              to="/tjanster" 
+              to="/tjanster/"
               className={`transition-colors duration-200 ${
                 activePage === "tjanster" 
                   ? "text-primary" 

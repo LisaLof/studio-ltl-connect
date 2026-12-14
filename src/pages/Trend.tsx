@@ -34,10 +34,10 @@ const Trend = () => {
           </h1>
           <div className="font-body text-body leading-relaxed text-foreground max-w-[620px] space-y-4">
             <p>
-              Trend & Inspiration Light är en koncentrerad trendrapport i PDF-format för företag som vill arbeta mer medvetet med färg, stil och visuell riktning. Rapporten släpps två år i förväg och ger dig ett tydligt kreativt underlag att arbeta vidare med. Rapporten har fokus på Skandinavien.
+              Trend & Inspiration Light är en koncentrerad trendrapport i PDF-format för företag som vill arbeta mer medvetet med färgtrender, stil och visuell inspiration. Rapporten släpps två år i förväg och ger dig ett tydligt kreativt underlag att arbeta vidare med. Rapporten har fokus på Skandinavien.
             </p>
             <p>
-              Varje rapport innehåller färgpaletter, moodboards, visuella riktningar och en kort analys av varför trenden är relevant.
+              Varje rapport innehåller färgpaletter, moodboards, visuella riktningar och en kort trendanalys av varför trenden är relevant.
               Rapporten är lätt att använda i planering, produktutveckling, content eller visuell kommunikation.
             </p>
           </div>
@@ -53,7 +53,7 @@ const Trend = () => {
               <div className="rounded-lg overflow-hidden border-2 border-transparent transition-colors duration-200 group-hover:border-primary">
                   <img
                     src={trendCardVarSommar2028}
-                    alt="Förhandsvisning av trendrapport Sommar/Vår 2028 – naturliga material, mjuka neutrala toner och subtila digitala influenser"
+                    alt="Förhandsvisning av trendrapport Sommar/Vår 2028, naturliga material, mjuka neutrala toner och subtila digitala influenser"
                     className="w-full aspect-square object-cover"
                     loading="lazy"
                 />
@@ -68,7 +68,7 @@ const Trend = () => {
               <div className="rounded-lg overflow-hidden border-2 border-transparent transition-colors duration-200 group-hover:border-primary">
                   <img
                     src={trendCardJul}
-                    alt="Förhandsvisning av trendrapport Jul 2027 – varma jultoner och stämningsfulla detaljer"
+                    alt="Förhandsvisning av trendrapport Jul 2027, varma jultoner och stämningsfulla detaljer"
                     className="w-full aspect-square object-cover"
                     loading="lazy"
                 />
@@ -83,7 +83,7 @@ const Trend = () => {
               <div className="rounded-lg overflow-hidden border-2 border-transparent transition-colors duration-200 group-hover:border-primary">
                   <img
                     src={trendCardHostVinter}
-                    alt="Förhandsvisning av trendrapport Höst/Vinter 2027 – naturnära färger och texturer"
+                    alt="Förhandsvisning av trendrapport Höst/Vinter 2027, naturnära färger och texturer"
                     className="w-full aspect-square object-cover"
                     loading="lazy"
                 />
@@ -98,7 +98,7 @@ const Trend = () => {
               <div className="rounded-lg overflow-hidden border-2 border-transparent transition-colors duration-200 group-hover:border-primary">
                   <img
                     src={trendCardVarSommar}
-                    alt="Förhandsvisning av trendrapport Sommar/Vår 2027 – fräscha pasteller och lekfull energi"
+                    alt="Förhandsvisning av trendrapport Vår/Sommar 2027, fräscha pasteller och lekfull energi"
                     className="w-full aspect-square object-cover"
                     loading="lazy"
                 />
@@ -132,7 +132,7 @@ const Trend = () => {
           <div className="mb-8">
             <img
               src={trendVarSommar2028}
-              alt="Moodboard för Sommar/Vår 2028 – naturliga material, mjuka neutrala toner och subtila digitala influenser"
+              alt="Moodboard för Sommar/Vår 2028, naturliga material, mjuka neutrala toner och subtila digitala influenser"
               className="w-full max-w-3xl rounded-lg animate-fade-in"
               loading="lazy"
             />
@@ -149,7 +149,7 @@ const Trend = () => {
             </p>
           </div>
           <Link
-            to="/om-studio-ltl"
+            to="/om-studio-ltl/"
             className="inline-block font-body font-medium text-button bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:bg-primary-hover transition-colors duration-200"
           >
             Beställ via kontakt
@@ -164,7 +164,7 @@ const Trend = () => {
           <div className="mb-8">
             <img
               src={trendJul}
-              alt="Moodboard för Julen 2027 – taktila material, handgjorda detaljer och klassiska julnyanser i modern tappning"
+              alt="Moodboard för Julen 2027, taktila material, handgjorda detaljer och klassiska julnyanser i modern tappning"
               className="w-full max-w-3xl rounded-lg animate-fade-in"
               loading="lazy"
             />
@@ -181,7 +181,7 @@ const Trend = () => {
             </p>
           </div>
           <Link
-            to="/om-studio-ltl"
+            to="/om-studio-ltl/"
             className="inline-block font-body font-medium text-button bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:bg-primary-hover transition-colors duration-200"
           >
             Beställ via kontakt
@@ -196,7 +196,7 @@ const Trend = () => {
           <div className="mb-8">
             <img
               src={trendHostVinter}
-              alt="Moodboard för Höst/Vinter 2027 – naturfärgade toner, strukturer och retroinfluenser med modern estetik"
+              alt="Moodboard för Höst/Vinter 2027, naturfärgade toner, strukturer och retroinfluenser med modern estetik"
               className="w-full max-w-3xl rounded-lg animate-fade-in"
               loading="lazy"
             />
@@ -213,7 +213,7 @@ const Trend = () => {
             </p>
           </div>
           <Link
-            to="/om-studio-ltl"
+            to="/om-studio-ltl/"
             className="inline-block font-body font-medium text-button bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:bg-primary-hover transition-colors duration-200"
           >
             Beställ via kontakt
@@ -228,7 +228,7 @@ const Trend = () => {
           <div className="mb-8">
             <img
               src={trendVarSommar}
-              alt="Moodboard för Vår/Sommar 2027 – fräscha toner, mjuka pasteller och optimistisk energi"
+              alt="Moodboard för Vår/Sommar 2027, fräscha toner, mjuka pasteller och optimistisk energi"
               className="w-full max-w-3xl rounded-lg animate-fade-in"
               loading="lazy"
             />
@@ -245,7 +245,7 @@ const Trend = () => {
             </p>
           </div>
           <Link
-            to="/om-studio-ltl"
+            to="/om-studio-ltl/"
             className="inline-block font-body font-medium text-button bg-primary text-primary-foreground px-6 py-3 rounded-lg hover:bg-primary-hover transition-colors duration-200"
           >
             Beställ via kontakt

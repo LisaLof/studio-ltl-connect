@@ -41,6 +41,9 @@ const OmStudioLTL = () => {
               Studio LTL drivs av Lisa Löfgren, designer, trendkreatör och art director med lång erfarenhet från kreativa branscher. Jag hjälper företag att skapa tydliga visuella uttryck som känns genomtänkta, hållbara och relevanta över tid.
             </p>
             <p>
+              Studio LTL är baserat i Kävlinge kommun i Skåne och arbetar med företag såväl lokalt som på distans i hela Sverige.
+            </p>
+            <p>
               Min bakgrund finns inom produktutveckling, konceptdesign och visuellt ledarskap. I dessa roller har jag lärt mig att kombinera strategi och estetik och att skapa material som inte bara är snyggt utan som fungerar i verkligheten.
             </p>
             <p>

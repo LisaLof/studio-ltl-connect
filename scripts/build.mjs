@@ -20,7 +20,7 @@ const replaceRequired = (html, pattern, replacement, label) => {
   return html.replace(pattern, typeof replacement === "function" ? replacement : () => replacement);
 };
 
-const addMetadata = (template, page) => {
+const addMetadata = (template, page, structuredData) => {
   let html = template;
   html = replaceRequired(html, /<title>.*?<\/title>/s, `<title>${escapeText(page.title)}</title>`, "the title");
   html = replaceRequired(
@@ -65,6 +65,20 @@ const addMetadata = (template, page) => {
     );
   }
 
+  for (const name of ["title", "description"]) {
+    html = replaceRequired(
+      html,
+      new RegExp(`<meta\\s+name="twitter:${name}"\\s+content="[^"]*"\\s*\\/>`),
+      `<meta name="twitter:${name}" content="${escapeAttribute(page[name])}" />`,
+      `the Twitter ${name}`,
+    );
+  }
+  html = replaceRequired(
+    html,
+    /<script id="studio-ltl-schema" type="application\/ld\+json">[\s\S]*?<\/script>/,
+    `<script id="studio-ltl-schema" type="application/ld+json">${JSON.stringify(structuredData).replaceAll("<", "\\u003c")}</script>`,
+    "the structured data",
+  );
   return html;
 };
 
@@ -145,12 +159,12 @@ try {
   const serverEntry = await import(
     `${pathToFileURL(path.join(serverBuildDirectory, "entry-server.js")).href}?built=${Date.now()}`
   );
-  const { render, publicRoutes, seoByRoute } = serverEntry;
+  const { render, publicRoutes, seoByRoute, structuredDataFor } = serverEntry;
   const template = await readFile(path.join(outputDirectory, "index.html"), "utf8");
 
   for (const route of publicRoutes) {
     const markup = render(route);
-    const html = addMetadata(template.replace('<div id="root"></div>', `<div id="root">${markup}</div>`), seoByRoute[route]);
+    const html = addMetadata(template.replace('<div id="root"></div>', `<div id="root">${markup}</div>`), seoByRoute[route], structuredDataFor(route));
     const routeDirectory = route === "/" ? outputDirectory : path.join(outputDirectory, route.slice(1));
     await mkdir(routeDirectory, { recursive: true });
     await writeFile(path.join(routeDirectory, "index.html"), html);

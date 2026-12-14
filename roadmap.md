@@ -1,7 +1,6 @@
-# SEO and static routing
+# Focused SEO and AI search update
 
-- [x] Centralize metadata and canonical URLs for the five public routes
-- [x] Add server rendering without changing the page designs or content
-- [x] Integrate prerendering and deployment-file generation into npm run build
-- [x] Verify route HTML, metadata, assets, sitemap, robots.txt, and HTTP responses
-- [x] Document the build and deployment steps
+- [x] Update approved Swedish copy and metadata without changing design or commercial terms
+- [x] Add factual structured data and consistent trailing-slash internal links
+- [x] Generate docs with the existing build and verify static HTML, hydration, navigation and typecheck
+- [x] Commit source and generated production files for GitHub synchronization

@@ -11,28 +11,28 @@ const ServicesSection = () => {
       imageAlt: "Designer arbetar med branding och visuell identitet på dator",
       title: "Branding & Designpaket",
       description: "En komplett visuell grund för företag som vill ta sitt uttryck på allvar. Du får logotyp, färgpalett, typografi, formspråk och visuella exempel som ger ditt företag en professionell och sammanhållen identitet.",
-      linkTo: "/branding",
+      linkTo: "/branding/",
     },
     {
       image: cardTrend,
       imageAlt: "Moodboard med trendiga färgprover, material och botaniska element",
       title: "Trend & Visuell Inspiration",
       description: "Lättillgängliga trendrapporter och visuella riktningar för dig som vill arbeta mer medvetet och planerat. Färgpaletter, moodboards och insikter för att stärka dina kreativa beslut, säsong för säsong.",
-      linkTo: "/trend",
+      linkTo: "/trend/",
     },
     {
       image: cardContact,
       imageAlt: "Kreativ arbetsplats med orange retrotelefon och färgprover i studio",
       title: "Hör av dig!",
       description: "Har du frågor eller vill boka ett möte? Du är varmt välkommen att höra av dig. Jag hjälper gärna till att hitta rätt tjänst för ditt företag.",
-      linkTo: "/om-studio-ltl",
+      linkTo: "/om-studio-ltl/",
     },
     {
       image: cardTjanster,
       imageAlt: "Moodboard med färgprover, materialprov och visuella referenser i studio",
       title: "Andra tjänster",
       description: "Strategisk visuell rådgivning för företag som vill förstå vad deras kommunikation signalerar idag och vad som bör prioriteras framåt.",
-      linkTo: "/tjanster",
+      linkTo: "/tjanster/",
     },
   ];
 
