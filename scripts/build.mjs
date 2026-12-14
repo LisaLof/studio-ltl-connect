@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { access, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { access, cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { build } from "vite";
@@ -175,6 +175,12 @@ try {
   await writeFile(path.join(outputDirectory, "sitemap.xml"), createSitemap(publicRoutes, seoByRoute));
   await rm(path.join(outputDirectory, "404.html"), { force: true });
   await verifyBuild(publicRoutes, seoByRoute);
+
+  // Keep GitHub Pages output intact and supply Lovable's required artifact.
+  const lovableOutputDirectory = path.join(root, "dist");
+  await rm(lovableOutputDirectory, { recursive: true, force: true });
+  await cp(outputDirectory, lovableOutputDirectory, { recursive: true });
+  await access(path.join(lovableOutputDirectory, "index.html"));
 
   console.log(`Prerendered and verified ${publicRoutes.length} routes in docs/.`);
 } finally {
